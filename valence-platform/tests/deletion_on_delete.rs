@@ -384,7 +384,9 @@ async fn tm_s1_set_null_via_apply_under_update_deny() {
     .await
     .expect("set null despite Update deny");
 
-    let row = QueryCore::get_record_json("tm_s1_child", "c1", &v, valence::use_!(r"**Test:** Fixture row load for `deletion_on_delete` so the suite can assert on_delete cascade, set-null, and restrict outcomes. CI and developers running the suite only."))
+    // The stored row, not the deleter's view: the child schema has no Read policy.
+    let row = backend
+        .get_record("tm_s1_child", "c1")
         .await
         .unwrap()
         .unwrap();
