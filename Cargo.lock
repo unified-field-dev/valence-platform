@@ -1585,9 +1585,9 @@ dependencies = [
 
 [[package]]
 name = "serde_json"
-version = "1.0.151"
+version = "1.0.157"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c841b55ecdae098c80dcae9cf767f6f8a0c2cdb3416bbef72181df4d0fe73f14"
+checksum = "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
 dependencies = [
  "itoa",
  "memchr",
@@ -2172,7 +2172,7 @@ dependencies = [
 [[package]]
 name = "uf-valence"
 version = "0.1.5"
-source = "git+https://github.com/unified-field-dev/valence?branch=main#ef2ce1ea8bc23655c2eb2f17b557213bf04451d5"
+source = "git+https://github.com/unified-field-dev/valence?branch=main#fd0fd2d34abce28118bb7a8898572ae0a1f554c1"
 dependencies = [
  "uf-valence-backend-hybrid",
  "uf-valence-backend-indradb",
@@ -2186,7 +2186,7 @@ dependencies = [
 [[package]]
 name = "uf-valence-backend-hybrid"
 version = "0.1.5"
-source = "git+https://github.com/unified-field-dev/valence?branch=main#ef2ce1ea8bc23655c2eb2f17b557213bf04451d5"
+source = "git+https://github.com/unified-field-dev/valence?branch=main#fd0fd2d34abce28118bb7a8898572ae0a1f554c1"
 dependencies = [
  "async-trait",
  "serde",
@@ -2199,7 +2199,7 @@ dependencies = [
 [[package]]
 name = "uf-valence-backend-indradb"
 version = "0.1.5"
-source = "git+https://github.com/unified-field-dev/valence?branch=main#ef2ce1ea8bc23655c2eb2f17b557213bf04451d5"
+source = "git+https://github.com/unified-field-dev/valence?branch=main#fd0fd2d34abce28118bb7a8898572ae0a1f554c1"
 dependencies = [
  "async-trait",
  "indradb-lib",
@@ -2212,7 +2212,7 @@ dependencies = [
 [[package]]
 name = "uf-valence-backend-mem"
 version = "0.1.5"
-source = "git+https://github.com/unified-field-dev/valence?branch=main#ef2ce1ea8bc23655c2eb2f17b557213bf04451d5"
+source = "git+https://github.com/unified-field-dev/valence?branch=main#fd0fd2d34abce28118bb7a8898572ae0a1f554c1"
 dependencies = [
  "async-trait",
  "serde_json",
@@ -2223,7 +2223,7 @@ dependencies = [
 [[package]]
 name = "uf-valence-backend-postgres"
 version = "0.1.5"
-source = "git+https://github.com/unified-field-dev/valence?branch=main#ef2ce1ea8bc23655c2eb2f17b557213bf04451d5"
+source = "git+https://github.com/unified-field-dev/valence?branch=main#fd0fd2d34abce28118bb7a8898572ae0a1f554c1"
 dependencies = [
  "async-trait",
  "serde_json",
@@ -2236,7 +2236,7 @@ dependencies = [
 [[package]]
 name = "uf-valence-backend-sql"
 version = "0.1.5"
-source = "git+https://github.com/unified-field-dev/valence?branch=main#ef2ce1ea8bc23655c2eb2f17b557213bf04451d5"
+source = "git+https://github.com/unified-field-dev/valence?branch=main#fd0fd2d34abce28118bb7a8898572ae0a1f554c1"
 dependencies = [
  "serde",
  "serde_json",
@@ -2251,7 +2251,7 @@ dependencies = [
 [[package]]
 name = "uf-valence-backend-sqlite"
 version = "0.1.5"
-source = "git+https://github.com/unified-field-dev/valence?branch=main#ef2ce1ea8bc23655c2eb2f17b557213bf04451d5"
+source = "git+https://github.com/unified-field-dev/valence?branch=main#fd0fd2d34abce28118bb7a8898572ae0a1f554c1"
 dependencies = [
  "async-trait",
  "serde_json",
@@ -2265,7 +2265,7 @@ dependencies = [
 [[package]]
 name = "uf-valence-codegen"
 version = "0.1.5"
-source = "git+https://github.com/unified-field-dev/valence?branch=main#ef2ce1ea8bc23655c2eb2f17b557213bf04451d5"
+source = "git+https://github.com/unified-field-dev/valence?branch=main#fd0fd2d34abce28118bb7a8898572ae0a1f554c1"
 dependencies = [
  "anyhow",
  "prettyplease",
@@ -2279,7 +2279,7 @@ dependencies = [
 [[package]]
 name = "uf-valence-core"
 version = "0.1.5"
-source = "git+https://github.com/unified-field-dev/valence?branch=main#ef2ce1ea8bc23655c2eb2f17b557213bf04451d5"
+source = "git+https://github.com/unified-field-dev/valence?branch=main#fd0fd2d34abce28118bb7a8898572ae0a1f554c1"
 dependencies = [
  "async-trait",
  "chrono",
@@ -2298,7 +2298,7 @@ dependencies = [
 [[package]]
 name = "uf-valence-macros"
 version = "0.1.5"
-source = "git+https://github.com/unified-field-dev/valence?branch=main#ef2ce1ea8bc23655c2eb2f17b557213bf04451d5"
+source = "git+https://github.com/unified-field-dev/valence?branch=main#fd0fd2d34abce28118bb7a8898572ae0a1f554c1"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -2309,7 +2309,7 @@ dependencies = [
 [[package]]
 name = "uf-valence-schema-dsl"
 version = "0.1.5"
-source = "git+https://github.com/unified-field-dev/valence?branch=main#ef2ce1ea8bc23655c2eb2f17b557213bf04451d5"
+source = "git+https://github.com/unified-field-dev/valence?branch=main#fd0fd2d34abce28118bb7a8898572ae0a1f554c1"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -2319,7 +2319,7 @@ dependencies = [
 [[package]]
 name = "uf-valence-telemetry"
 version = "0.1.5"
-source = "git+https://github.com/unified-field-dev/valence?branch=main#ef2ce1ea8bc23655c2eb2f17b557213bf04451d5"
+source = "git+https://github.com/unified-field-dev/valence?branch=main#fd0fd2d34abce28118bb7a8898572ae0a1f554c1"
 dependencies = [
  "serde_json",
 ]
@@ -2406,6 +2406,7 @@ dependencies = [
  "log",
  "serde",
  "serde_json",
+ "sqlx",
  "tokio",
  "uf-quark",
  "uf-valence",

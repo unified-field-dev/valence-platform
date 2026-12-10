@@ -229,6 +229,8 @@ struct RowFailure<'a> {
     rule: String,
     message: &'a str,
     row: Option<&'a serde_json::Value>,
+    /// The run's initiator, copied so the row error follows the run's read access.
+    initiated_by: &'a str,
 }
 
 /// Save a [`ValenceIterRowError`] with record values removed from its message, then count
@@ -244,6 +246,7 @@ async fn save_row_failure(valence: &Valence, failure: RowFailure<'_>) -> anyhow:
         field,
         Some(failure.rule),
         Utc::now(),
+        Some(failure.initiated_by.to_string()),
     )
     .map_err(|e| anyhow!("{}", e))?;
     ValenceIterRowError::create(err, valence, valence::use_!(r"When **Valence platform iter and deletion** needs to persist work, we **save Valence Iter Row Error** so the next step in that feature can continue with the latest values. People and services allowed for **Valence platform iter and deletion** use this data for that workflow—not as a general export of unrelated personal fields."))
@@ -293,6 +296,7 @@ pub async fn run_valence_iter_row_worker(
             save_row_failure(
                 &valence,
                 RowFailure {
+                    initiated_by: run.initiated_by(),
                     run_id: &run_id,
                     batch_id: &batch_id,
                     row_id: &row_id,
@@ -313,6 +317,7 @@ pub async fn run_valence_iter_row_worker(
             save_row_failure(
                 &valence,
                 RowFailure {
+                    initiated_by: run.initiated_by(),
                     run_id: &run_id,
                     batch_id: &batch_id,
                     row_id: &row_id,
@@ -338,6 +343,7 @@ pub async fn run_valence_iter_row_worker(
         save_row_failure(
             &valence,
             RowFailure {
+                initiated_by: run.initiated_by(),
                 run_id: &run_id,
                 batch_id: &batch_id,
                 row_id: &row_id,

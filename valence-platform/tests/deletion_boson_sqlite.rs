@@ -332,6 +332,7 @@ async fn seed_failed_step(boot: &Valence, run_id: &str, table: &str, record_id: 
         Some(ValenceDeletionStepFailureKind::BackendError),
         None,
         None,
+        None,
     )
     .unwrap();
     ValenceDeletionStep::upsert(

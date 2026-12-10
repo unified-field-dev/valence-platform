@@ -162,6 +162,7 @@ async fn seed_step(boot: &Valence, run_id: &str, step: StepFixture<'_>) -> Strin
         step.failure_kind,
         None,
         None,
+        None,
     )
     .unwrap();
     let step_id = uuid::Uuid::new_v4().to_string();
